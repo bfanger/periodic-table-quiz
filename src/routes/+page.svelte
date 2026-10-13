@@ -23,13 +23,13 @@
   </h1>
   <div class="mb-4 flex justify-center gap-4">
     <a
-      href={resolve("/quiz/name")}
+      href={resolve("quiz/name")}
       class="rounded border px-3 py-1 text-sm font-medium transition hover:bg-gray-100"
     >
       Guess the name
     </a>
     <a
-      href={resolve("/quiz/symbol")}
+      href={resolve("quiz/symbol")}
       class="rounded border px-3 py-1 text-sm font-medium transition hover:bg-gray-100"
     >
       Guess the symbol

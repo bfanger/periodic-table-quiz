@@ -11,11 +11,11 @@ export default function runesMode() {
   return {
     name: "runesMode",
     /**
-     * @param {{content:string, filename:string}} options
+     * @param {{content:string, filename?:string}} options
      */
     markup({ content, filename }) {
       if (
-        filename.startsWith(srcFolder) &&
+        filename?.startsWith(srcFolder) &&
         !content.includes("<svelte:options")
       ) {
         content += `\n<svelte:options runes />`;
